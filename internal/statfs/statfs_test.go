@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/tinkyrain/go-sysmon/internal/statfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/statfs"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

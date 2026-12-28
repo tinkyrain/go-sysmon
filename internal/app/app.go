@@ -4,10 +4,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/tinkyrain/go-sysmon/internal/config"
-	"github.com/tinkyrain/go-sysmon/internal/metrics"
-	"github.com/tinkyrain/go-sysmon/internal/ui"
-	"github.com/tinkyrain/go-sysmon/internal/ui/view"
+	"github.com/tinkyrain/go-sysmon/v2/internal/config"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/view"
 )
 
 func Run(

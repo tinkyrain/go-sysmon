@@ -3,8 +3,8 @@ package pages
 import (
 	tui "github.com/metaspartan/gotui/v5"
 	"github.com/metaspartan/gotui/v5/widgets"
-	"github.com/tinkyrain/go-sysmon/internal/ui/components"
-	"github.com/tinkyrain/go-sysmon/internal/ui/view"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/components"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/view"
 )
 
 func MemoryPage(data view.Memory, x1, y1, x2, y2 int) tui.Drawable {

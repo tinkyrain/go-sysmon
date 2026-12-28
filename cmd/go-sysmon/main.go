@@ -9,11 +9,11 @@ import (
 	"runtime/debug"
 	"syscall"
 
-	"github.com/tinkyrain/go-sysmon/internal/app"
-	"github.com/tinkyrain/go-sysmon/internal/config"
-	"github.com/tinkyrain/go-sysmon/internal/metrics"
-	"github.com/tinkyrain/go-sysmon/internal/statfs"
-	"github.com/tinkyrain/go-sysmon/internal/ui"
+	"github.com/tinkyrain/go-sysmon/v2/internal/app"
+	"github.com/tinkyrain/go-sysmon/v2/internal/config"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics"
+	"github.com/tinkyrain/go-sysmon/v2/internal/statfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui"
 )
 
 var (

@@ -8,11 +8,11 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/cpu"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/disk"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/memory"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/system"
-	"github.com/tinkyrain/go-sysmon/internal/statfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/cpu"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/disk"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/memory"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/system"
+	"github.com/tinkyrain/go-sysmon/v2/internal/statfs"
 )
 
 func metricsFiles() map[string]string {

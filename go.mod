@@ -1,4 +1,4 @@
-module github.com/tinkyrain/go-sysmon
+module github.com/tinkyrain/go-sysmon/v2
 
 go 1.26.0
 

@@ -9,10 +9,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/tinkyrain/go-sysmon/internal/app"
-	"github.com/tinkyrain/go-sysmon/internal/config"
-	"github.com/tinkyrain/go-sysmon/internal/metrics"
-	"github.com/tinkyrain/go-sysmon/internal/ui/view"
+	"github.com/tinkyrain/go-sysmon/v2/internal/app"
+	"github.com/tinkyrain/go-sysmon/v2/internal/config"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/view"
 )
 
 const (

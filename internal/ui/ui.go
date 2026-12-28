@@ -5,9 +5,9 @@ import (
 
 	tui "github.com/metaspartan/gotui/v5"
 	"github.com/metaspartan/gotui/v5/widgets"
-	"github.com/tinkyrain/go-sysmon/internal/ui/components"
-	"github.com/tinkyrain/go-sysmon/internal/ui/pages"
-	"github.com/tinkyrain/go-sysmon/internal/ui/view"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/components"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/pages"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/view"
 )
 
 type Renderer interface {

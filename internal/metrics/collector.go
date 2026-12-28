@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/tinkyrain/go-sysmon/internal/metrics/cpu"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/disk"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/memory"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/system"
-	"github.com/tinkyrain/go-sysmon/internal/procfs"
-	"github.com/tinkyrain/go-sysmon/internal/statfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/cpu"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/disk"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/memory"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/system"
+	"github.com/tinkyrain/go-sysmon/v2/internal/procfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/statfs"
 )
 
 type Collector struct {

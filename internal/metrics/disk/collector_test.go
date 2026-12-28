@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/tinkyrain/go-sysmon/internal/procfs"
-	"github.com/tinkyrain/go-sysmon/internal/statfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/procfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/statfs"
 )
 
 func diskFiles() map[string]string {

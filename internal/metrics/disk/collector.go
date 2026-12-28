@@ -1,8 +1,8 @@
 package disk
 
 import (
-	"github.com/tinkyrain/go-sysmon/internal/procfs"
-	"github.com/tinkyrain/go-sysmon/internal/statfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/procfs"
+	"github.com/tinkyrain/go-sysmon/v2/internal/statfs"
 )
 
 type Collector struct {

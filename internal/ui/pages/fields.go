@@ -3,7 +3,7 @@ package pages
 import (
 	"strings"
 
-	"github.com/tinkyrain/go-sysmon/internal/ui/view"
+	"github.com/tinkyrain/go-sysmon/v2/internal/ui/view"
 )
 
 func fieldsText(fields []view.Field) string {

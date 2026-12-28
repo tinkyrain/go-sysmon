@@ -3,10 +3,10 @@ package metrics
 import (
 	"time"
 
-	"github.com/tinkyrain/go-sysmon/internal/metrics/cpu"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/disk"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/memory"
-	"github.com/tinkyrain/go-sysmon/internal/metrics/system"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/cpu"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/disk"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/memory"
+	"github.com/tinkyrain/go-sysmon/v2/internal/metrics/system"
 )
 
 type Snapshot struct {

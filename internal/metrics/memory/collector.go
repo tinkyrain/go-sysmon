@@ -1,6 +1,6 @@
 package memory
 
-import "github.com/tinkyrain/go-sysmon/internal/procfs"
+import "github.com/tinkyrain/go-sysmon/v2/internal/procfs"
 
 type Collector struct {
 	meminfoReader meminfoReader
